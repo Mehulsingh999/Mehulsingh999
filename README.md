@@ -43,7 +43,7 @@ More every day until Day 30.
 
 ## 🧰 Skills
 
-**AI:** Anthropic API, agents & tool calling, MCP, RAG (BM25 + embeddings + hybrid), evals, prompt caching, model routing
-**Code:** Python, TypeScript/Node, React, SQL, Java/Spring Boot, REST APIs
-**Data:** Snowflake & Cortex, Tableau
-**Product:** customer discovery, scoping MVPs, PRDs, go-to-market
+- **AI:** Anthropic API, agents & tool calling, MCP, RAG (BM25 + embeddings + hybrid), evals, prompt caching, model routing
+- **Code:** Python, TypeScript/Node, React, SQL, Java/Spring Boot, REST APIs
+- **Data:** Snowflake & Cortex, Tableau
+- **Product:** customer discovery, scoping MVPs, PRDs, go-to-market
